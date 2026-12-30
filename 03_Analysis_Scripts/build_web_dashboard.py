@@ -51,7 +51,7 @@ payload = {
 }
 
 html = """<!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="en" dir="ltr">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -565,7 +565,7 @@ html = """<!DOCTYPE html>
             <span id="navAbout">عن محلل البيانات</span>
           </button>
         </nav>
-        <div class="lang-toggle" id="langToggle" data-lang="ar" role="group" aria-label="Language switch">
+        <div class="lang-toggle" id="langToggle" data-lang="en" role="group" aria-label="Language switch">
           <span class="lang-thumb" aria-hidden="true"></span>
           <button type="button" class="lang-btn" data-set-lang="ar" onclick="setLanguage('ar')">عربي</button>
           <button type="button" class="lang-btn" data-set-lang="en" onclick="setLanguage('en')">EN</button>
@@ -861,7 +861,7 @@ html = """<!DOCTYPE html>
     // 0:inv, 1:date, 2:month, 3:hour, 4:day_ar, 5:shift, 6:section, 7:cashier,
     // 8:product, 9:category, 10:qty, 11:total, 12:cost, 13:profit, 14:payment, 15:status, 16:notes
 
-    let CURRENT_LANG = localStorage.getItem('tirhal_lang') === 'en' ? 'en' : 'ar';
+    let CURRENT_LANG = localStorage.getItem('tirhal_lang') === 'ar' ? 'ar' : 'en';
     let CURRENT_TAB = 'overview';
 
     const DATA_EN = {
