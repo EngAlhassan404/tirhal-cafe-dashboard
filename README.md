@@ -3,7 +3,7 @@
 [![Live Demo](https://img.shields.io/badge/Live%20Dashboard-Spacefast-2563EB?style=for-the-badge)](https://tirhal-cafe-dashboard.space.fast/)
 [![Python](https://img.shields.io/badge/Python-pandas-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![Chart.js](https://img.shields.io/badge/Frontend-Chart.js-FF6384?style=for-the-badge&logo=chartdotjs&logoColor=white)](https://www.chartjs.org/)
-[![Bilingual](https://img.shields.io/badge/Language-AR%20%7C%20EN-0EA5E9?style=for-the-badge)](https://tirhal-cafe-dashboard.space.fast/)
+[![Bilingual](https://img.shields.io/badge/Language-EN%20%7C%20AR-0EA5E9?style=for-the-badge)](https://tirhal-cafe-dashboard.space.fast/)
 
 An end-to-end **data cleaning, analysis, and bilingual interactive web dashboard** built for **Tirhal Cafe** (synthetic local-market POS portfolio dataset, H1 2025, YER).
 
@@ -18,7 +18,7 @@ This project transforms raw, inconsistent POS transaction logs into a validated 
 
 ### Key Highlights
 - **End-to-End Python Pipeline:** Automated ingestion, text standardization, calculation reconciliation, duplicate removal, and structured JSON export.
-- **Bilingual Single-Page Web Dashboard (`عربي | EN`):** Full `RTL ↔ LTR` layout flipping with persistent language preference (`localStorage`).
+- **Bilingual Single-Page Web Dashboard (`EN | عربي`):** Starts in English (`LTR`) with full `LTR ↔ RTL` layout flipping and persistent language preference (`localStorage`).
 - **Interactive Client-Side Filtering:** Filter dynamically by metric, category, product, shift, section, and date range with instant chart and KPI updates.
 - **Dedicated Returns & Cancellations View:** Separates completed revenue from cancelled/returned orders for transparent operational tracking.
 - **Alternative Streamlit App Included:** Lightweight prototype dashboard in `04_Streamlit_App/`.
